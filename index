@@ -1,0 +1,127 @@
+!DOCTYPE html
+html lang=en
+
+head
+  meta charset=UTF-8
+  meta name=viewport content=width=device-width, initial-scale=1.0
+  titleDocumenttitle
+  link href=httpscdn.jsdelivr.netnpmbootstrap@5.0.2distcssbootstrap.min.css rel=stylesheet
+    integrity=sha384-EVSTQN3azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC crossorigin=anonymous
+head
+
+body
+
+   div class=container
+
+        div class=row
+            div class=col-4Hey! Welcome.div
+            div class=col-4Hey! Welcome.div
+            div class=col-4Hey! Welcome.div
+        div
+
+        div class=row
+            div class=col-4Hey! Welcome.div
+            div class=col-4Hey! Welcome.div
+            div class=col-4Hey! Welcome.div
+        div
+     div
+
+  div class=container
+
+        div class=row
+            div class=col-12 col-md-6 col-lg-3 bg-warning text-white p-3 m-5 text-center
+                img src=httpsencrypted-tbn0.gstatic.comimagesq=tbnANd9GcSCoqVsYW15sS4GRxta0mR7vwDF1N9efXLQWQ&s alt=img height=100px width=100px
+            div
+            div class=col-12 col-md-6 col-lg-3 bg-danger text-white p-3 m-5
+                Column 2
+            div
+            div class=col-12 col-md-6 col-lg-3 bg-success text-white p-3 m-5
+                Column
+            div
+        div
+     div
+
+  !-- button --
+   button class=btn btn-primaryClick Herebutton
+
+  !-- ALERT --
+  div class=alert alert-success mt-5This is a success message!div
+
+  !-- badge --
+   button class=btn btn-secondary m-5
+        Inbox span class=badge bg-danger20span
+    button
+ 
+
+  !-- carousel --
+   div id=carouselExampleControls class=carousel slide data-bs-ride=carousel
+    div class=carousel-inner
+      div class=carousel-item active
+        img src=httpsnextu.pkcdnshopfiles1F0610EA-97FE-4854-A02F-44505F66DCF6_700x_9d162ec7-9bff-433c-b210-4417c673dee8.webpv=1756984071 class=d-block w-100 alt=img height=600
+      div
+      div class=carousel-item
+        img src=httpsstorage.googleapis.compod_public1300197010.jpg class=d-block w-100 alt=img height=600
+      div
+      div class=carousel-item
+        img src=httpsi.pinimg.com564xb1dc83b1dc83298ec0906185e696de21b4c04e.jpg class=d-block w-100 alt=img height=600
+      div
+    div
+    button class=carousel-control-prev type=button data-bs-target=#carouselExampleControls data-bs-slide=prev
+      span class=carousel-control-prev-icon aria-hidden=truespan
+      span class=visually-hiddenPreviousspan
+    button
+    button class=carousel-control-next type=button data-bs-target=#carouselExampleControls data-bs-slide=next
+      span class=carousel-control-next-icon aria-hidden=truespan
+      span class=visually-hiddenNextspan
+    button
+  div
+
+  !-- tabs --
+  ul class=nav nav-tabs
+    li class=nav-item
+      a class=nav-link active data-bs-toggle=tab href=#homeHomea
+    li
+    li class=nav-item
+      a class=nav-link data-bs-toggle=tab href=#profileProfilea
+    li
+  ul
+
+      !-- tab content --
+      div class=tab-content p-3 border border-top-0
+        div class=tab-pane fade show active id=homeThis is home tab contentdiv
+        div class=tab-pane fade id=profileThis is profile tab contentdiv
+      div
+
+!-- input group  --
+div class=input-group mb-3
+   span class=input-group-text@span
+   input type=text class=form-control placeholder=username
+div
+
+!-- form-floating --
+div class=form-floating mb-3
+  input type=text class=form-control id=emailInput placeholder=name@gmail.com
+  label for=emailInputEmail Addresslabel
+div
+
+!-- form validation --
+input type=text class=form-control is-valid placeholder=Looks Good!br
+input type=text class=form-control is-invalid placeholder=Error!
+
+
+!-- classes --
+div class=p-5 border border-success m-3 text-center bg-warning rounded
+  box with padding border margin centralized and background.
+div
+
+
+script src=httpscdn.jsdelivr.netnpm@popperjscore@2.9.2distumdpopper.min.js
+        integrity=sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p
+        crossorigin=anonymousscript
+
+      script src=httpscdn.jsdelivr.netnpmbootstrap@5.0.2distjsbootstrap.min.js
+        integrity=sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDzbgldoEyl4H0zUF0QKbrJ0EcQF
+        crossorigin=anonymousscript
+body
+
+html
